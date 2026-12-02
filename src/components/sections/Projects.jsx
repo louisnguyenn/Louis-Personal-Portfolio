@@ -19,7 +19,7 @@ export const Projects = () => {
       ],
       githubLink: 'https://github.com/louisnguyenn/sentinel',
       liveLink: '',
-      image: '/projects/sentinel.png',
+      image: 'images/projects/sentinel_hmi_panel.png',
       imageAlt: 'Sentinel live HMI dashboard',
     },
     {
@@ -39,7 +39,7 @@ export const Projects = () => {
       ],
       githubLink: 'https://github.com/louisnguyenn/cnc-virtual-sim',
       liveLink: '',
-      image: '/projects/cnc-sim.png',
+      image: 'images/projects/cnc_toolpath3d.png',
       imageAlt: 'CNC simulator toolpath visualization',
     },
     {
