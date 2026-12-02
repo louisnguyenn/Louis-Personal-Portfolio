@@ -56,8 +56,9 @@ export const Hero = () => {
               delay={0.3}
             >
               <p className="mt-6 max-w-lg text-base font-light leading-relaxed text-gray-400 sm:text-lg">
-                Aspiring industrial automation and control systems engineer
-                whose career started on the shop floor. I do my best work close to the problem: understanding how the work is done firsthand, then building the software that improves it.
+                Engineering Systems and Computing student whose career started
+                on the shop floor, working alongside the people, machines, and
+                processes that drive manufacturing.
               </p>
             </AnimateContent>
           </div>
