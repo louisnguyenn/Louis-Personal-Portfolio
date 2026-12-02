@@ -19,6 +19,8 @@ export const Projects = () => {
       ],
       githubLink: 'https://github.com/louisnguyenn/sentinel',
       liveLink: '',
+      image: '/projects/sentinel.png',
+      imageAlt: 'Sentinel live HMI dashboard',
     },
     {
       title: 'CNC Virtual Simulator',
@@ -37,6 +39,8 @@ export const Projects = () => {
       ],
       githubLink: 'https://github.com/louisnguyenn/cnc-virtual-sim',
       liveLink: '',
+      image: '/projects/cnc-sim.png',
+      imageAlt: 'CNC simulator toolpath visualization',
     },
     {
       title: 'Cask',
@@ -46,6 +50,8 @@ export const Projects = () => {
       technologies: ['C', 'CMake', 'CTest'],
       githubLink: 'https://github.com/louisnguyenn/cask',
       liveLink: '',
+      image: '',
+      imageAlt: '',
     },
   ];
 
@@ -68,7 +74,31 @@ export const Projects = () => {
               delay={index * 0.1}
             >
               <article className="group border-b border-white/10">
-                <div className="grid gap-5 py-8 sm:grid-cols-[1fr_auto] sm:gap-7">
+                <div
+                  className={`grid gap-5 py-8 sm:gap-7 ${
+                    project.image
+                      ? 'sm:grid-cols-[220px_1fr_auto]'
+                      : 'sm:grid-cols-[1fr_auto]'
+                  }`}
+                >
+                  {/* Project image */}
+                  {project.image && (
+                    <a
+                      href={project.liveLink || project.githubLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Open ${project.title}`}
+                      className="block aspect-video w-full overflow-hidden rounded-lg border border-white/10 bg-white/5 sm:aspect-[4/3]"
+                    >
+                      <img
+                        src={project.image}
+                        alt={project.imageAlt}
+                        loading="lazy"
+                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      />
+                    </a>
+                  )}
+
                   {/* Project content */}
                   <div className="min-w-0">
                     <div className="flex flex-col gap-1">
