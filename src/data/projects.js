@@ -78,6 +78,18 @@ export const projects = [
     imageAlt: 'Bloom hero page',
     featured: false,
   },
+    {
+    title: 'Traceback',
+    subtitle: 'AI-Powered Project Onboarding for Developers',
+    description:
+      'AI-powered summaries and analytics to summarize Git commits, merges, and diffs for quick project onboarding.',
+    technologies: ['TypeScript', 'React.js', 'Next.js', 'Tailwind CSS', 'Supabase', 'Gemini API'],
+    githubLink: 'https://github.com/louisnguyenn/traceback',
+    liveLink: 'https://traceback-steel.vercel.app/',
+    image: '/images/projects/traceback_hero.png',
+    imageAlt: 'Traceback hero page',
+    featured: false,
+  },
   // Add more projects here. Leave out `featured` (or set it to false)
   // to show a project only on the /projects page.
 ];
