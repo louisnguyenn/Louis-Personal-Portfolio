@@ -1,0 +1,59 @@
+// Single source of truth for every project.
+// `featured: true` projects appear on the home page; all projects appear on /projects.
+export const projects = [
+  {
+    title: 'Sentinel',
+    subtitle: 'Production-monitoring Platform',
+    description:
+      'PLC-style scan cycle, finite-state machine, safety interlocks, and Modbus TCP communication, paired with a Python vision module and live HMI.',
+    technologies: [
+      'C++',
+      'Python',
+      'CMake',
+      'OpenCV',
+      'Modbus TCP',
+      'Tkinter',
+      'Google Test',
+    ],
+    githubLink: 'https://github.com/louisnguyenn/sentinel',
+    liveLink: '',
+    image: '/images/projects/sentinel_hmi_panel.png',
+    imageAlt: 'Sentinel live HMI dashboard',
+    featured: true,
+  },
+  {
+    title: 'CNC Virtual Simulator',
+    subtitle: 'Real-time Machine Simulation',
+    description:
+      'Parses industry-standard G-code and simulates the coordinated motion of a three-axis CNC machine in real time.',
+    technologies: [
+      'C++',
+      'Python',
+      'CMake',
+      'NumPy',
+      'pandas',
+      'Matplotlib',
+      'Plotly',
+      'Google Test',
+    ],
+    githubLink: 'https://github.com/louisnguyenn/cnc-virtual-sim',
+    liveLink: '',
+    image: '/images/projects/cnc_toolpath3d.png',
+    imageAlt: 'CNC simulator toolpath visualization',
+    featured: true,
+  },
+  {
+    title: 'Cask',
+    subtitle: 'C-Based Atomic Storage Kernel',
+    description:
+      'A minimal binary file-backed key-value store focused on memory safety, deterministic data layout, and toolchain-driven development.',
+    technologies: ['C', 'CMake', 'CTest'],
+    githubLink: 'https://github.com/louisnguyenn/cask',
+    liveLink: '',
+    image: '/images/projects/cask_output.png',
+    imageAlt: 'Cask terminal output',
+    featured: true,
+  },
+  // Add more projects here. Leave out `featured` (or set it to false)
+  // to show a project only on the /projects page.
+];
