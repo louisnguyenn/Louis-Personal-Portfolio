@@ -54,6 +54,18 @@ export const projects = [
     imageAlt: 'Cask terminal output',
     featured: true,
   },
+  {
+    title: 'Prodlog',
+    subtitle: 'Data Management System',
+    description:
+      'A console program that lets a factory manager keep track of products, machines, and daily output.',
+    technologies: ['C++', 'CMake'],
+    githubLink: 'https://github.com/louisnguyenn/prodlog',
+    liveLink: '',
+    image: '/images/projects/prodlog_output.png',
+    imageAlt: 'Prodlog terminal output',
+    featured: false,
+  },
   // Add more projects here. Leave out `featured` (or set it to false)
   // to show a project only on the /projects page.
 ];
