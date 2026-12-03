@@ -66,6 +66,18 @@ export const projects = [
     imageAlt: 'Prodlog terminal output',
     featured: false,
   },
+  {
+    title: 'Bloom',
+    subtitle: 'AI-Powered Crop Disease Detection',
+    description:
+      'AI-powered crop disease detection and monitoring platform for Canadian farmers.',
+    technologies: ['TypeScript', 'React.js', 'Next.js', 'Tailwind CSS', 'Gemini API'],
+    githubLink: 'https://github.com/louisnguyenn/bloom',
+    liveLink: 'https://bloom-lac-pi.vercel.app/',
+    image: '/images/projects/bloom_hero.png',
+    imageAlt: 'Bloom hero page',
+    featured: false,
+  },
   // Add more projects here. Leave out `featured` (or set it to false)
   // to show a project only on the /projects page.
 ];
