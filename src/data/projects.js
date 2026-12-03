@@ -78,7 +78,7 @@ export const projects = [
     imageAlt: 'Bloom hero page',
     featured: false,
   },
-    {
+  {
     title: 'Traceback',
     subtitle: 'AI-Powered Project Onboarding for Developers',
     description:
@@ -88,6 +88,18 @@ export const projects = [
     liveLink: 'https://traceback-steel.vercel.app/',
     image: '/images/projects/traceback_hero.png',
     imageAlt: 'Traceback hero page',
+    featured: false,
+  },
+  {
+    title: 'SmartCV',
+    subtitle: 'AI-Powered Resume and Cover Letter Generation, and ATS Scanning',
+    description:
+      'AI-powered full-stack web application that helps users build, tailor, and create their resumes, cover letters, and ATS scan their resumes.',
+    technologies: ['JavaScript', 'React.js', 'Node.js', 'Express.js', 'Tailwind CSS', 'Gemini API'],
+    githubLink: 'https://github.com/louisnguyenn/smartcv',
+    liveLink: 'https://smart-cv-khaki.vercel.app/',
+    image: '/images/projects/smartcv_hero.png',
+    imageAlt: 'SmartCV hero page',
     featured: false,
   },
   // Add more projects here. Leave out `featured` (or set it to false)
