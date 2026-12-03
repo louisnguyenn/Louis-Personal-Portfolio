@@ -50,8 +50,8 @@ export const Projects = () => {
       technologies: ['C', 'CMake', 'CTest'],
       githubLink: 'https://github.com/louisnguyenn/cask',
       liveLink: '',
-      image: '',
-      imageAlt: '',
+      image: 'images/projects/cask_output.png',
+      imageAlt: 'Cask terminal output',
     },
   ];
 
