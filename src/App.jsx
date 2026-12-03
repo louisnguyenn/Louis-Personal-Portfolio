@@ -1,15 +1,18 @@
 import { useState } from 'react';
+import { Route, Routes } from 'react-router-dom';
 import './App.css';
 import { Background } from './components/Background';
 import { MobileMenu } from './components/MobileMenu';
 import { Navbar } from './components/Navbar';
 import Particles from './components/Particles';
+import { ScrollToHash } from './components/ScrollToHash';
 import { About } from './components/sections/About';
 import { Contact } from './components/sections/Contact';
 import { Experience } from './components/sections/Experience';
 import { Footer } from './components/sections/Footer';
 import { Hero } from './components/sections/Hero';
 import { Projects } from './components/sections/Projects';
+import { ProjectsPage } from './components/sections/ProjectsPage';
 import './index.css';
 
 function App() {
@@ -18,6 +21,7 @@ function App() {
 
   return (
     <>
+      <ScrollToHash />
       <div style={{ position: 'relative', width: '100%', minHeight: '100vh' }}>
         <div
           style={{
@@ -52,11 +56,21 @@ function App() {
           <Navbar menuOpen={menuOpen} setMenuOpen={setMenuOpen} />{' '}
           {/* calling mobile navbar component */}
           {/* <MobileMenu menuOpen={menuOpen} setMenuOpen={setMenuOpen} />{" "} */}
-          <Hero />
-          <About />
-          <Experience />
-          <Projects />
-          <Contact />
+          <Routes>
+            <Route
+              path="/"
+              element={
+                <>
+                  <Hero />
+                  <About />
+                  <Experience />
+                  <Projects />
+                  <Contact />
+                </>
+              }
+            />
+            <Route path="/projects" element={<ProjectsPage />} />
+          </Routes>
           <Footer />
         </div>
       </div>

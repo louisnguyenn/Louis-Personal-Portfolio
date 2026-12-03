@@ -1,14 +1,16 @@
 import { Github, Linkedin, Mail, Menu, X } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import FadeContent from './animations/FadeContent';
 
 export const Navbar = ({ menuOpen, setMenuOpen }) => {
   const closeMenu = () => setMenuOpen(false);
 
+  // leading "/" so these work from any page (e.g. /projects), not just home
   const navLinks = [
-    { href: '#about', label: 'ABOUT' },
-    { href: '#experience', label: 'EXPERIENCE' },
-    { href: '#projects', label: 'PROJECTS' },
-    { href: '#contact', label: 'CONTACT' },
+    { href: '/#about', label: 'ABOUT' },
+    { href: '/#experience', label: 'EXPERIENCE' },
+    { href: '/#projects', label: 'PROJECTS' },
+    { href: '/#contact', label: 'CONTACT' },
   ];
 
   const socialLinks = [
@@ -28,7 +30,7 @@ export const Navbar = ({ menuOpen, setMenuOpen }) => {
       label: 'Email',
     },
   ];
-  
+
   return (
     <>
       <nav className="fixed top-0 left-0 right-0 z-40 px-6">
@@ -53,12 +55,12 @@ export const Navbar = ({ menuOpen, setMenuOpen }) => {
               initialOpacity={0}
               className="hidden md:flex"
             >
-              <a
-                href="#home"
+              <Link
+                to="/#home"
                 className="text-xs font-medium tracking-[0.18em] text-gray-400 transition-colors duration-300 hover:text-white"
               >
                 LOUIS NGUYEN
-              </a>
+              </Link>
             </FadeContent>
 
             {/* Desktop navigation */}
@@ -70,13 +72,13 @@ export const Navbar = ({ menuOpen, setMenuOpen }) => {
               className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-6 md:flex"
             >
               {navLinks.map(({ href, label }) => (
-                <a
+                <Link
                   key={href}
-                  href={href}
+                  to={href}
                   className="text-xs font-medium tracking-[0.18em] text-gray-400 transition-colors duration-300 hover:text-white"
                 >
                   {label}
-                </a>
+                </Link>
               ))}
             </FadeContent>
 
@@ -123,13 +125,13 @@ export const Navbar = ({ menuOpen, setMenuOpen }) => {
 
           <div className="absolute top-0 left-0 flex h-full w-64 flex-col border-r border-white/10 bg-[#030518]/90 px-6 py-7 backdrop-blur-xl">
             <div className="flex items-center justify-between border-b border-white/10 pb-5">
-              <a
-                href="#home"
+              <Link
+                to="/#home"
                 onClick={closeMenu}
                 className="text-xs font-medium tracking-[0.18em] text-gray-300 transition-colors duration-300 hover:text-white"
               >
                 LOUIS NGUYEN
-              </a>
+              </Link>
 
               <button
                 type="button"
@@ -143,14 +145,14 @@ export const Navbar = ({ menuOpen, setMenuOpen }) => {
 
             <div className="mt-8 flex flex-col gap-6">
               {navLinks.map(({ href, label }) => (
-                <a
+                <Link
                   key={href}
-                  href={href}
+                  to={href}
                   onClick={closeMenu}
                   className="text-lg font-light text-gray-400 transition-colors duration-300 hover:text-white"
                 >
                   {label}
-                </a>
+                </Link>
               ))}
             </div>
 
