@@ -161,6 +161,18 @@ export const projects = [
     imageAlt: 'Percepta hero page',
     featured: false,
   },
+  {
+    title: 'Searchflix',
+    subtitle: 'Live Movie Search',
+    description:
+      'An interactive and modern web application that allows users to search for movies by name and view detailed movie cards with key information like the title, poster, release date, and more.',
+    technologies: ['JavaScript', 'React.js', 'HTML', 'CSS'],
+    githubLink: 'https://github.com/louisnguyenn/searchflix',
+    liveLink: 'https://louisnguyenn.github.io/searchflix/',
+    image: '/images/projects/searchflix_hero.png',
+    imageAlt: 'Searchflix hero page',
+    featured: false,
+  },
   // Add more projects here. Leave out `featured` (or set it to false)
   // to show a project only on the /projects page.
 ];
