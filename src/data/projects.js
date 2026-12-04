@@ -193,6 +193,17 @@ export const projects = [
     imageAlt: 'Gemify hero page',
     featured: false,
   },
+  {
+    title: 'Retail Data Analysis',
+    subtitle: 'Exploratory Data Analysis',
+    description: 'Explored, cleaned, and analyzed retail sales data using SQL.',
+    technologies: ['SQL'],
+    githubLink: 'https://github.com/louisnguyenn/Retail_Data_Analysis',
+    liveLink: '',
+    image: '/images/projects/retail_data.png',
+    imageAlt: 'Retail data sheet',
+    featured: false,
+  },
   // Add more projects here. Leave out `featured` (or set it to false)
   // to show a project only on the /projects page.
 ];
