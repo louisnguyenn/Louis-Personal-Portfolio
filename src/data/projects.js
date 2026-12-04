@@ -224,6 +224,25 @@ export const projects = [
     imageAlt: 'Air quality index bar graph',
     featured: false,
   },
+  {
+    title: 'FocusIn',
+    subtitle: 'Chrome Extension for Productivity',
+    description:
+      'An AI-powered Google Chrome extension designed to help users stay focused and creates practice quizzes for effective studying.',
+    technologies: [
+      'JavaScript',
+      'HTML',
+      'CSS',
+      'Chrome Extensions API',
+      'Chrome Storage API',
+      'Gemini API',
+    ],
+    githubLink: 'https://github.com/louisnguyenn/FocusIn',
+    liveLink: '',
+    image: '/images/projects/focusin_hero.jpg',
+    imageAlt: 'FocusIn hero page',
+    featured: false,
+  },
   // Add more projects here. Leave out `featured` (or set it to false)
   // to show a project only on the /projects page.
 ];
