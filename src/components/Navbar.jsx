@@ -35,7 +35,7 @@ export const Navbar = ({ menuOpen, setMenuOpen }) => {
     <>
       <nav className="fixed top-0 left-0 right-0 z-40 px-6">
         <div className="mx-auto w-full max-w-3xl border-b border-white/10 bg-[#030518]/70 backdrop-blur-lg">
-          <div className="relative flex h-14 items-center">
+          <div className="relative flex h-14 items-center px-4 sm:px-6">
             {/* Mobile hamburger */}
             <button
               type="button"
