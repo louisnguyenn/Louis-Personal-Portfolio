@@ -173,6 +173,26 @@ export const projects = [
     imageAlt: 'Searchflix hero page',
     featured: false,
   },
+  {
+    title: 'Gemify',
+    subtitle: 'Live Artists and Music Search',
+    description:
+      'A music discovery web app that lets you search artists and explore their albums and tracks. It also features an AI chatbot, allowing users to ask questions about songs and artists.',
+    technologies: [
+      'JavaScript',
+      'React.js',
+      'Bootstrap',
+      'CSS',
+      'Node.js',
+      'Spotify API',
+      'Gemini API',
+    ],
+    githubLink: 'https://github.com/louisnguyenn/Gemify',
+    liveLink: 'https://louisnguyenn.github.io/Gemify/',
+    image: '/images/projects/gemify_hero.png',
+    imageAlt: 'Gemify hero page',
+    featured: false,
+  },
   // Add more projects here. Leave out `featured` (or set it to false)
   // to show a project only on the /projects page.
 ];
