@@ -197,11 +197,31 @@ export const projects = [
     title: 'Retail Data Analysis',
     subtitle: 'Exploratory Data Analysis',
     description: 'Explored, cleaned, and analyzed retail sales data using SQL.',
-    technologies: ['SQL'],
+    technologies: ['SQL', 'Excel'],
     githubLink: 'https://github.com/louisnguyenn/Retail_Data_Analysis',
     liveLink: '',
     image: '/images/projects/retail_data.png',
     imageAlt: 'Retail data sheet',
+    featured: false,
+  },
+  {
+    title: 'Air Quality Data Analysis',
+    subtitle: 'Air Quality Analysis in Cities',
+    description:
+      'A data analysis project examining air quality metrics across different cities, using Python and Jupyter Notebook.',
+    technologies: [
+      'Python',
+      'Jupyter Notebook',
+      'NumPy',
+      'Pandas',
+      'Matplotlib',
+      'Seaborn',
+    ],
+    githubLink:
+      'https://github.com/louisnguyenn/Global_Air_Quality_Data_Analysis',
+    liveLink: '',
+    image: '/images/projects/aqi_analysis.png',
+    imageAlt: 'Air quality index bar graph',
     featured: false,
   },
   // Add more projects here. Leave out `featured` (or set it to false)
