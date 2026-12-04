@@ -142,6 +142,25 @@ export const projects = [
     imageAlt: 'Linear regression graph of invariant mass',
     featured: false,
   },
+  {
+    title: 'Percepta',
+    subtitle: 'Real-Time Intrusion Detection System',
+    description:
+      'A full-stack web application that uses your webcam to detect unauthorized human presence in real-time.',
+    technologies: [
+      'JavaScript',
+      'React.js',
+      'Tailwind CSS',
+      'Python',
+      'Flask',
+      'OpenCV',
+    ],
+    githubLink: 'https://github.com/louisnguyenn/Percepta',
+    liveLink: '',
+    image: '/images/projects/percepta_hero.png',
+    imageAlt: 'Percepta hero page',
+    featured: false,
+  },
   // Add more projects here. Leave out `featured` (or set it to false)
   // to show a project only on the /projects page.
 ];
