@@ -217,7 +217,7 @@ export const About = () => {
                       >
                         Linamar Corporation
                       </a>{' '}
-                      as a Quality Inspector
+                      as a Machine Operator
                     </li>
                   </ul>
                 </div>
