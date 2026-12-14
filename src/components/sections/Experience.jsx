@@ -3,20 +3,29 @@ import { ScrollReveal } from '../animations/ScrollReveal';
 export const Experience = () => {
   const experiences = [
     {
-      title: 'Undergraduate Research Assistant',
       company: 'University of Guelph',
-      period: 'November 2026 \u2014 Present',
-      description:
-        'Multimodal Language-Guided Robotic Grasping',
+      period: '2026 \u2014 Present',
       link: 'https://www.uoguelph.ca/',
       logo: '/logos/university_of_guelph_logo.jpg',
+      positions: [
+        {
+          title: 'Undergraduate Research Assistant',
+          period: 'December 2026 \u2014 Present',
+          description: 'Smart pipeline systems and instrumentation',
+        },
+        {
+          title: 'Undergraduate Research Assistant',
+          period: 'November 2026 \u2014 Present',
+          description: 'Robot learning with LLMs',
+        },
+      ],
     },
     {
       title: 'Maintenance Assistant',
       company: 'RIMOWA',
       period: 'June 2026 \u2014 Present',
       description:
-        'Workstation design, cross-functional collaboration, and manufacturing process improvement',
+        'Workstation design, cross-functional collaboration, and manufacturing process improvement.',
       link: 'https://www.rimowa.com/ca/en/home',
       logo: '/logos/rimowa_logo.jpg',
     },
@@ -30,22 +39,22 @@ export const Experience = () => {
           title: 'Machine Operator',
           period: 'May 2025 \u2014 August 2025',
           description:
-            'Operated four CNC lathes and developed experience in the quality assurance lab, where I learned CMM operations and GD&T principles.',
+            'Operated four CNC lathes and developed experience in the quality assurance lab',
         },
         {
           title: 'Machine Operator',
           period: 'July 2024 \u2014 August 2024',
-          description: 'Operated two CNC lathes and a broach machine.',
+          description: 'Operated two CNC lathes and a broach machine',
         },
         {
           title: 'Machine Operator',
           period: 'July 2023 \u2014 August 2023',
-          description: 'Operated a double disk grinder.',
+          description: 'Operated a double disk grinder',
         },
         {
-          title: 'Quality Inspector',
+          title: 'Machine Operator',
           period: 'July 2022 \u2014 September 2022',
-          description: 'Quality inspection and validation.',
+          description: 'Machine operation and quality validation',
         },
       ],
     },
