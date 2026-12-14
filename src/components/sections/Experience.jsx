@@ -25,7 +25,7 @@ export const Experience = () => {
       company: 'RIMOWA',
       period: 'June 2026 \u2014 Present',
       description:
-        'Workstation design, cross-functional collaboration, and manufacturing process improvement.',
+        'Workstation design, cross-functional collaboration, and manufacturing process improvement',
       link: 'https://www.rimowa.com/ca/en/home',
       logo: '/logos/rimowa_logo.jpg',
     },
